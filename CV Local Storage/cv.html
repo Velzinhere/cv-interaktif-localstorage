@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CV Interaktif</title>
+
+  <!-- GOOGLE FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <div class="profile">
+
+      <img
+      id="profileImage"
+      src="https://i.imgur.com/8Km9tLL.png"
+      alt="Profile">
+
+      <h2 id="cvNama">Moch Rivel</h2>
+
+      <p>Web Developer</p>
+
+    </div>
+
+    <div class="menu">
+
+      <div class="menu-item">
+        <i class="fa-solid fa-user"></i>
+        <span>Profile</span>
+      </div>
+
+      <div class="menu-item">
+        <i class="fa-solid fa-code"></i>
+        <span>Skills</span>
+      </div>
+
+      <div class="menu-item">
+        <i class="fa-solid fa-envelope"></i>
+        <span>Contact</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <div class="header">
+
+      <h1>Curriculum Vitae</h1>
+
+      <p>
+        CV Interaktif menggunakan HTML, CSS, JavaScript,
+        dan Local Storage
+      </p>
+
+    </div>
+
+    <!-- FORM -->
+    <div class="card">
+
+      <h3>
+        <i class="fa-solid fa-pen"></i>
+        Edit Data CV
+      </h3>
+
+      <div class="form-group">
+        <label>Foto Profile</label>
+        <input type="file" id="foto" accept="image/*">
+      </div>
+
+      <div class="form-group">
+        <label>Nama Lengkap</label>
+        <input type="text" id="nama">
+      </div>
+
+      <div class="form-group">
+        <label>Tentang Saya</label>
+        <textarea id="tentang"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Skill</label>
+        <input type="text" id="skill">
+      </div>
+
+      <div class="form-group">
+        <label>Email / Kontak</label>
+        <input type="text" id="kontak">
+      </div>
+
+      <button onclick="simpanData()">
+        <i class="fa-solid fa-floppy-disk"></i>
+        Simpan CV
+      </button>
+
+    </div>
+
+    <!-- HASIL -->
+    <div class="card hasil">
+
+      <h3>
+        <i class="fa-solid fa-id-card"></i>
+        Hasil CV
+      </h3>
+
+      <div class="hasil-item">
+        <h4>Nama</h4>
+        <p id="outputNama"></p>
+      </div>
+
+      <div class="hasil-item">
+        <h4>Tentang Saya</h4>
+        <p id="outputTentang"></p>
+      </div>
+
+      <div class="hasil-item">
+        <h4>Skill</h4>
+        <p id="outputSkill"></p>
+      </div>
+
+      <div class="hasil-item">
+        <h4>Kontak</h4>
+        <p id="outputKontak"></p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
